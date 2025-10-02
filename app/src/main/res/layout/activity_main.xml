@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ConstraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+  <TextView
+      android:id="@+id/tVTituloDolar"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Dolares"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.5"
+      android:layout_marginTop="16dp"/>
+
+  <EditText
+      android:id="@+id/eTDolar"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="8dp"
+      android:ems="10"
+      android:inputType="numberDecimal"
+      app:layout_constraintTop_toBottomOf="@id/tVTituloDolar"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginHorizontal="32dp"/>
+
+  <TextView
+      android:id="@+id/tVTituloEuro"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Euros"
+      app:layout_constraintTop_toBottomOf="@id/eTDolar"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.5"
+      android:layout_marginTop="16dp"/>
+
+  <EditText
+      android:id="@+id/eTEuro"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="8dp"
+      android:ems="10"
+      android:inputType="numberDecimal"
+      app:layout_constraintTop_toBottomOf="@id/tVTituloEuro"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginHorizontal="32dp"/>
+
+
+  <RadioGroup
+      android:id="@+id/rgOpciones"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      app:layout_constraintTop_toBottomOf="@id/eTEuro"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="24dp">
+
+    <RadioButton
+        android:id="@+id/rbEuroADolar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Euros a Dolares"/>
+
+    <RadioButton
+        android:id="@+id/rbDolarAEuro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dolares a Euros"
+        android:checked="true"/>
+  </RadioGroup>
+
+  <TextView
+      android:id="@+id/txtTituloResultado"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Cambio a..."
+      android:textStyle="bold"
+      app:layout_constraintTop_toBottomOf="@id/rgOpciones"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="16dp"/>
+
+  <TextView
+      android:id="@+id/txtResultado"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text=""
+      android:textSize="18sp"
+      app:layout_constraintTop_toBottomOf="@id/txtTituloResultado"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="16dp"/>
+
+  <Button
+      android:id="@+id/btnConvertir"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Convertir"
+      app:layout_constraintTop_toBottomOf="@id/txtResultado"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="24dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
